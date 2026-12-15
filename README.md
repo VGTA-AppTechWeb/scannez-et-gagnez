@@ -286,6 +286,10 @@ ligne, vous devez publier son code source sous la même licence. Texte complet :
 
 Bibliothèques et polices incluses (qrcodejs, Outfit, DM Sans) : voir [NOTICE](NOTICE) et le dossier `licences/`.
 
+## Soutenir le projet
+
+Cet outil vous est utile ? Vous pouvez soutenir son développement sur [Ko-fi](https://ko-fi.com/vgta1).
+
 ---
 
 <sub>Projet publié par [AppTech](https://apptech.fr).</sub>
