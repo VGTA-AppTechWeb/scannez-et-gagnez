@@ -1,0 +1,3 @@
+# Seul le dossier public/ doit être servi. Ce fichier sert quand tout le dossier est envoyé chez l'hébergeur
+# (racine web impossible à régler) : config.php, inc/, donnees/, outils/… sont alors refusés.
+Require all denied

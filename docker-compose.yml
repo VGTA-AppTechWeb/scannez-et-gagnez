@@ -1,0 +1,11 @@
+# Avant le premier lancement :  cp config.exemple.php config.php   (puis complétez-le)
+services:
+  scannez:
+    build: .
+    image: scannez-et-gagnez
+    restart: unless-stopped
+    ports:
+      - "8080:80"            # http://localhost:8080/  (mettez un proxy HTTPS devant, voir le README)
+    volumes:
+      - ./config.php:/var/www/scannez/config.php:ro
+      - ./donnees:/var/www/scannez/donnees

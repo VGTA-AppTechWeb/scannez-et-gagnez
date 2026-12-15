@@ -1,0 +1,6 @@
+.git
+config.php
+donnees
+docs
+*.log
+.DS_Store

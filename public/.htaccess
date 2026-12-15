@@ -1,0 +1,6 @@
+# Le dossier public/ est le seul servi (le .htaccess du dossier parent refuse tout le reste)
+Require all granted
+Options -Indexes
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

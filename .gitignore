@@ -1,0 +1,6 @@
+# Réglages et données de votre installation : jamais dans Git
+config.php
+donnees/*
+!donnees/.htaccess
+*.log
+.DS_Store

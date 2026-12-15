@@ -1,0 +1,21 @@
+Scannez & Gagnez
+Logiciel libre publié sous la licence GNU Affero General Public License version 3 (fichier LICENSE).
+
+Ce dépôt inclut les éléments tiers suivants, chacun sous sa propre licence :
+
+1. qrcodejs (public/assets/qrcode.min.js)
+   Bibliothèque JavaScript de génération de QR codes.
+   Source : https://github.com/davidshimjs/qrcodejs (fichier qrcode.min.js, identique à l'original,
+   avec un commentaire d'en-tête ajouté pour rappeler sa licence).
+   Copyright (c) 2012 davidshimjs
+   Licence MIT : licences/qrcodejs-MIT.txt
+
+2. Police Outfit (public/assets/polices/outfit-*.woff2)
+   Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+   SIL Open Font License, version 1.1 : licences/Outfit-OFL.txt
+
+3. Police DM Sans (public/assets/polices/dm-sans-*.woff2)
+   Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+   SIL Open Font License, version 1.1 : licences/DMSans-OFL.txt
+
+Les polices sont fournies au format WOFF2 (sous-ensembles latin et latin étendu), sans modification de leur dessin.
