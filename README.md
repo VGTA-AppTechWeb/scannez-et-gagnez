@@ -1,5 +1,7 @@
 # 🎁 Scannez & Gagnez
 
+**⬇️ [Télécharger la dernière version](https://github.com/VGTA-AppTechWeb/scannez-et-gagnez/releases/latest)** (fichier `.zip` prêt à installer)
+
 Un jeu concours par QR code, à héberger vous-même. Vous créez le jeu, vous affichez le QR code sur votre stand, dans
 votre boutique ou sur une affiche ; vos visiteurs le scannent, s'inscrivent en 30 secondes sur leur téléphone, et vous
 tirez le gagnant au sort.
@@ -71,7 +73,7 @@ e-mail (les variantes comme `Prenom.Nom+jeu@gmail.com` sont reconnues), champ pi
 
 Pour un hébergement mutualisé (OVH, o2switch, Infomaniak, Hostinger…) ou tout serveur Apache / nginx avec PHP.
 
-1. **Téléchargez** la dernière version (bouton « Code » puis « Download ZIP », ou la page « Releases ») et décompressez-la.
+1. **Téléchargez** la [dernière version](https://github.com/VGTA-AppTechWeb/scannez-et-gagnez/releases/latest) (fichier `.zip`) et décompressez-la.
 2. **Copiez `config.exemple.php` en `config.php`** et ouvrez-le dans un éditeur de texte. Remplissez au minimum
    `organisateur` et `contact_rgpd` (voir [Réglages](#réglages)).
 3. **Envoyez le dossier** chez votre hébergeur (FTP / SFTP, par exemple avec FileZilla).
